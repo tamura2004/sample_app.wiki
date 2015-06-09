@@ -40,10 +40,10 @@ $ gem source
 https://rubygems.org/
 
 $ gem source -r https://rubygems.org/
-$ gem source -a http://test.crm.local/
+$ gem source -a http://test.crm.local/gems/
 $ gem source
 *** CURRENT SOURCES ***
-https://rubygems.org/
+https://test.crm.local/gems/
 
 ```
 
